@@ -1,0 +1,7 @@
+torch
+numpy
+pandas
+transformers
+tqdm
+scikit-learn
+hf_transfer
